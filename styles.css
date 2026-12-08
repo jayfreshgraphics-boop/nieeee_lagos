@@ -361,7 +361,7 @@ footer.site p.small { font-size: 0.85rem; }
   display: flex; align-items: center; justify-content: center;
 }
 .pframe .ph img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
-.pframe::after { content: ""; position: absolute; inset: 0; background: url(assets/frame.png) center / 100% 100% no-repeat; pointer-events: none; }
+.pframe::after { content: ""; position: absolute; inset: 0; background: url(frame.png) center / 100% 100% no-repeat; pointer-events: none; }
 /* Meet the Chairman (home) */
 .chair-sec { background: linear-gradient(135deg, var(--green-deep), var(--green-dark)); color: #fff; padding: 64px 0; }
 .chair-row { display: flex; align-items: center; gap: 48px; justify-content: center; }
