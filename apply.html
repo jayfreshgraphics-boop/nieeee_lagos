@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply for Membership | NI4E Lagos Chapter</title>
+<meta name="description" content="Start your NI4E membership application — student, graduate, associate, corporate or fellow.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> / Apply for Membership</div>
+    <h1>Apply for Membership</h1>
+    <p>Complete the form below and the secretariat will guide you through the rest.</p>
+  </div>
+</section>
+
+
+<section class="block">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="sec-head" style="text-align:left;margin:0 0 24px"><span class="eyebrow">Application</span><h2 style="font-size:1.5rem">Membership Application</h2></div>
+      <form class="interest" onsubmit="event.preventDefault();alert('Thank you! Your application has been recorded. (Demo form — connect to your portal/backend.)');">
+        <label>Full Name</label><input type="text" required placeholder="e.g. Engr. Adebayo Ogunleye">
+        <label>Email</label><input type="email" required placeholder="you@example.com">
+        <label>Phone</label><input type="tel" placeholder="+234 ...">
+        <label>Membership Grade</label>
+        <select required>
+          <option value="">Select grade…</option>
+          <option>Student Member (SNIEEEE)</option>
+          <option>Graduate Member (GNIEEEE)</option>
+          <option>Corporate Member (MNIEEEE)</option>
+          <option>Fellow (FNIEEEE)</option>
+        </select>
+        <label>Details / Message</label><textarea rows="4" placeholder="Degree, experience, COREN status…"></textarea>
+        <button class="btn" type="submit">Submit Application</button>
+      </form>
+    </div>
+    <div>
+      <div class="card" style="height:fit-content">
+        <h3 style="color:var(--green-deep);margin-bottom:10px">What You'll Need</h3>
+        <ul style="margin-left:20px;color:var(--muted);font-size:.93rem">
+          <li>Valid academic credentials (degree/HND certificate)</li>
+          <li>COREN registerability details (for corporate grade)</li>
+          <li>Proof of years of experience (corporate/fellow)</li>
+          <li>Passport photograph</li>
+          <li>Registration fee payment as applicable</li>
+        </ul>
+        <div class="callout" style="margin-top:16px">Fellowship applications require sponsorship and review by the Fellows Board.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="shared.js"></script>
+</body>
+</html>
