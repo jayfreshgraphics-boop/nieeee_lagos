@@ -353,13 +353,24 @@ footer.site p.small { font-size: 0.85rem; }
 
 /* ---------- Leadership ---------- */
 .person { text-align: center; }
-.person .avatar {
-  width: 92px; height: 92px; border-radius: 50%; margin: 0 auto 14px;
+.pframe { position: relative; width: 190px; aspect-ratio: 1035 / 1395; margin: 0 auto 14px; }
+.pframe .ph {
+  position: absolute; left: 7.2%; right: 8%; top: 5.5%; bottom: 5.2%; overflow: hidden;
   background: linear-gradient(135deg, var(--green), var(--green-dark));
   color: var(--gold-light); font-size: 1.8rem; font-weight: 800;
   display: flex; align-items: center; justify-content: center;
-  border: 3px solid var(--gold);
 }
+.pframe .ph img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.pframe::after { content: ""; position: absolute; inset: 0; background: url(assets/frame.png) center / 100% 100% no-repeat; pointer-events: none; }
+/* Meet the Chairman (home) */
+.chair-sec { background: linear-gradient(135deg, var(--green-deep), var(--green-dark)); color: #fff; padding: 64px 0; }
+.chair-row { display: flex; align-items: center; gap: 48px; justify-content: center; }
+.chair-row .pframe { width: 280px; margin: 0; flex: none; }
+.chair-row .eyebrow { color: var(--gold-light); font-weight: 800; font-size: .78rem; letter-spacing: 2px; text-transform: uppercase; }
+.chair-row h2 { color: #fff; font-size: 1.9rem; margin: 8px 0 6px; }
+.chair-row .title { color: var(--gold-light); font-weight: 700; margin-bottom: 14px; }
+.chair-row p { color: #d8ecdf; max-width: 520px; margin-bottom: 22px; }
+@media (max-width: 760px) { .chair-row { flex-direction: column; text-align: center; gap: 24px; } .chair-row p { margin-left: auto; margin-right: auto; } }
 .person h3 { font-size: 1rem; color: var(--green-deep); }
 .person .role { color: var(--orange); font-weight: 700; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 1px; }
 
